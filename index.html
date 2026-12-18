@@ -10,12 +10,13 @@
   <meta property="og:image" content="assets/shots/1-library-desktop-en-light.webp">
   <meta name="theme-color" content="#0e1a33">
   <link rel="icon" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <header class="site-header">
     <div class="wrap">
-      <a class="brand" href="./"><img src="assets/symbol.png" alt=""><b>Boi<span>aura</span></b></a>
+      <a class="brand" href="./"><img src="assets/symbol-dark.png" alt=""><b>Boi<span>aura</span></b></a>
       <nav class="site-nav" aria-label="Main">
         <a href="#features">Features</a>
         <a href="#privacy">Privacy</a>
@@ -33,8 +34,8 @@
           <h1>A calm place to read, in Bangla and English.</h1>
           <p class="lead">Boiaura reads your EPUBs and PDFs, keeps them in your own Google Drive, and picks up where you left off on every device. No ads, no tracking, nothing between you and the page.</p>
           <div class="hero-actions">
-            <a class="button button-primary" href="#download">Download free</a>
-            <a class="button button-quiet" href="#features">See what it does</a>
+            <a class="play-badge" href="https://play.google.com/store/apps/details?id=app.boiaura"><img src="assets/google-play-badge.png" width="564" height="168" alt="Get it on Google Play"></a>
+            <a class="button button-quiet" href="#download">Windows and Linux</a>
           </div>
           <p class="hero-note">Android, Windows and Linux. iPhone, iPad and Mac are on the way.</p>
         </div>
@@ -139,23 +140,24 @@
       <div class="wrap">
         <div class="section-head">
           <h2>Download Boiaura.</h2>
-          <p>Free, with no ads and no subscriptions. Every version is on the releases page.</p>
+          <p>Free, with no ads and no subscriptions. Older versions are on the <a href="https://github.com/kazi-naimul/boiaura-releases/releases">releases page</a>.</p>
         </div>
         <div class="downloads">
           <div class="download">
             <h3>Android</h3>
-            <p class="file">APK for Android 7 and newer. Most phones need the <code>arm64-v8a</code> file.</p>
-            <a class="button" href="https://github.com/kazi-naimul/boiaura/releases/latest">Download for Android</a>
+            <p class="file">Android 7 and newer. Updates arrive automatically through Google Play.</p>
+            <a class="play-badge" href="https://play.google.com/store/apps/details?id=app.boiaura"><img src="assets/google-play-badge.png" width="564" height="168" alt="Get it on Google Play"></a>
+            <a class="alt-link" href="https://github.com/kazi-naimul/boiaura-releases/releases/latest/download/boiaura-android-arm64.apk">Or download the APK</a>
           </div>
           <div class="download">
             <h3>Windows</h3>
             <p class="file">Zip for 64-bit Windows 10 and 11. Unzip and open <code>boiaura.exe</code>.</p>
-            <a class="button" href="https://github.com/kazi-naimul/boiaura/releases/latest">Download for Windows</a>
+            <a class="button" href="https://github.com/kazi-naimul/boiaura-releases/releases/latest/download/boiaura-windows-x64.zip">Download for Windows</a>
           </div>
           <div class="download">
             <h3>Linux</h3>
             <p class="file">64-bit package. Extract it and run <code>./install.sh</code>. No sudo needed.</p>
-            <a class="button" href="https://github.com/kazi-naimul/boiaura/releases/latest">Download for Linux</a>
+            <a class="button" href="https://github.com/kazi-naimul/boiaura-releases/releases/latest/download/boiaura-linux-x64.tar.gz">Download for Linux</a>
           </div>
           <div class="download soon">
             <h3>iPhone, iPad and Mac</h3>
@@ -180,7 +182,7 @@
           </details>
           <details>
             <summary>Android says it blocked the install.</summary>
-            <p>Boiaura isn't on Google Play yet, so Android asks before installing an app from a download. When it asks, allow your browser or file manager to install unknown apps, then open the APK again.</p>
+            <p>That only happens with the APK download. Installing from Google Play avoids it and keeps Boiaura up to date. If you prefer the APK, allow your browser or file manager to install unknown apps when Android asks, then open the APK again.</p>
           </details>
           <details>
             <summary>Windows says "Windows protected your PC".</summary>
@@ -210,11 +212,11 @@
 
   <footer class="site-footer">
     <div class="wrap">
-      <a class="brand" href="./"><img src="assets/symbol.png" alt=""><b>Boi<span>aura</span></b></a>
+      <a class="brand" href="./"><img src="assets/symbol-dark.png" alt=""><b>Boi<span>aura</span></b></a>
       <nav aria-label="Legal">
         <a href="privacy.html">Privacy policy</a>
         <a href="terms.html">Terms of use</a>
-        <a href="https://github.com/kazi-naimul/boiaura/releases">Releases</a>
+        <a href="https://github.com/kazi-naimul/boiaura-releases/releases">Releases</a>
       </nav>
     </div>
   </footer>
