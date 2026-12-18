@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy policy · Boiaura</title>
+  <meta name="description" content="How Boiaura handles your data: no servers, no analytics, and only the Google Drive access it needs.">
+  <link rel="icon" href="assets/favicon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="./"><img src="assets/symbol.png" alt=""><b>Boi<span>aura</span></b></a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="./#features">Features</a>
+        <a class="nav-download" href="./#download">Download</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="legal">
+    <h1>Privacy policy</h1>
+    <p class="updated">Effective 18 December 2026</p>
+
+    <div class="summary-box">
+      <strong>In short</strong>
+      <ul>
+        <li>Boiaura has no servers. We never receive your books, notes, reading history or account details.</li>
+        <li>Your library and sync data are stored in your own Google Drive, using the narrowest access Google offers.</li>
+        <li>No analytics, no advertising, no tracking, and nothing sold or shared.</li>
+      </ul>
+    </div>
+
+    <h2>1. Who we are</h2>
+    <p>Boiaura is an ebook reader app for Android, Windows and Linux, made by [DEVELOPER NAME] ("we", "us"). This policy explains what the app does with your information. If you have a question, write to [CONTACT EMAIL].</p>
+
+    <h2>2. What Boiaura does not do</h2>
+    <ul>
+      <li>We don't run servers for Boiaura, so your data never passes through us.</li>
+      <li>The app contains no analytics, advertising or crash-reporting software.</li>
+      <li>We don't sell, rent or share personal information with anyone.</li>
+    </ul>
+
+    <h2>3. Google sign-in and Google Drive</h2>
+    <p>To keep your own library and sync it between devices, you sign in with your Google account. Browsing and reading free books from the Store works without signing in.</p>
+
+    <h3>What Boiaura asks Google for</h3>
+    <table>
+      <tr><th>Access</th><th>What it allows</th><th>Why</th></tr>
+      <tr><td>Your name, email address and profile picture</td><td>Shown in the app so you can see which account you're using</td><td>Account display only. Kept on your device.</td></tr>
+      <tr><td><code>drive.file</code></td><td>Only files Boiaura created, or that you chose in the Google Drive picker</td><td>To store the books you add in a "Boiaura" folder in your Drive, and to open books you import</td></tr>
+      <tr><td><code>drive.appdata</code></td><td>A hidden folder that only Boiaura can use, which doesn't show in your Drive</td><td>To sync your reading between devices</td></tr>
+    </table>
+    <p>Boiaura can't see, read or change any other file in your Google Drive.</p>
+
+    <h3>What is stored in your Drive</h3>
+    <ul>
+      <li><strong>Books</strong> you add, as ordinary EPUB and PDF files in the Boiaura folder.</li>
+      <li><strong>Sync data</strong> in the hidden app folder: the book list, your position in each book, highlights and notes, highlight colour names, collections and categories, reader settings, reading goals, the books you've finished, and minutes read per day. Reading time is tagged with a random device identifier, so two devices' minutes add up correctly. The identifier is created by the app and isn't linked to your phone or computer's hardware.</li>
+    </ul>
+    <p>This data travels directly between your device and Google. Google's handling of it is covered by the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+
+    <h3>Limited Use</h3>
+    <p>Boiaura's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. The data is used only to provide the reading and sync features you see in the app. It is not transferred to anyone, not used for advertising, not used to train AI or machine-learning models, and not read by people.</p>
+
+    <h2>4. Data on your device</h2>
+    <ul>
+      <li>Your library, reading positions, highlights, settings and downloaded books are kept in the app's storage on your device, so it works offline.</li>
+      <li>Your Google sign-in is kept in the operating system's secure storage: on Android by Google Play services and the Android Keystore, on Windows encrypted to your Windows user account, and on Linux in your keyring (GNOME Keyring or KWallet).</li>
+      <li>If you add a private OPDS catalog, its username and password are kept in that same secure storage, and are only ever sent to that catalog over HTTPS.</li>
+    </ul>
+
+    <h2>5. Other services the app talks to</h2>
+    <p>Some features connect to other websites directly from your device. Like any website, they see your IP address and the request itself. Their own privacy policies apply.</p>
+    <table>
+      <tr><th>When</th><th>Service</th><th>What is sent</th></tr>
+      <tr><td>Browsing or searching the Store</td><td>Project Gutenberg, Standard Ebooks, Unglue.it, Wikisource (English and Bangla), Internet Archive</td><td>Your search words and the books you open</td></tr>
+      <tr><td>Using a catalog you added</td><td>That catalog</td><td>Your requests, and your login if you gave one</td></tr>
+      <tr><td>Tapping <em>Look up</em> or <em>Dictionary</em></td><td>Wikipedia, Wiktionary</td><td>Only the text you selected</td></tr>
+      <tr><td>Tapping <em>Search Google</em> or <em>Translate</em></td><td>Google Search, Google Translate, opened in your browser</td><td>The text you selected</td></tr>
+    </table>
+    <p>Nothing is sent to these services unless you use the feature.</p>
+
+    <h2>6. Android permissions</h2>
+    <table>
+      <tr><th>Permission</th><th>Why</th></tr>
+      <tr><td>Internet</td><td>Google Drive, the Store, and look-ups</td></tr>
+      <tr><td>Do Not Disturb access</td><td>Only for Focus mode, and only if you grant it in system settings. Boiaura turns Do Not Disturb on for the time you choose and off again afterwards.</td></tr>
+      <tr><td>Run at startup</td><td>So a Focus session that was running when the phone restarted still ends on time</td></tr>
+    </table>
+    <p>Boiaura doesn't access your contacts, messages, calls or location. In Focus mode, Android decides which calls ring through based on your own starred contacts. The app never reads them.</p>
+
+    <h2>7. Keeping, deleting and taking your data</h2>
+    <ul>
+      <li><strong>Sign out</strong> in Settings to remove your Google sign-in from the device.</li>
+      <li><strong>Revoke access</strong> at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. Boiaura then can't reach your Drive.</li>
+      <li><strong>Delete your books</strong> by deleting the Boiaura folder in Google Drive. To delete the hidden sync data, open Google Drive on the web, go to Settings → Manage apps → Boiaura, and choose <em>Delete hidden app data</em>.</li>
+      <li><strong>Delete local data</strong> by uninstalling the app. On Linux, <code>~/.local/lib/boiaura/uninstall.sh</code> removes the app and its local library.</li>
+      <li><strong>Take your data with you:</strong> your books are plain files in your Drive, and highlights can be exported as Markdown from the app.</li>
+    </ul>
+    <p>Because we never hold your data, we can't view, change or delete it for you, and there's nothing on our side to request. Everything above is in your control.</p>
+
+    <h2>8. Security</h2>
+    <p>Connections to Google and to the catalogs use HTTPS. Sign-in tokens and catalog passwords are kept in your system's secure storage. No system is perfectly secure, so keep your device and Google account protected with a lock screen and a strong password.</p>
+
+    <h2>9. Children</h2>
+    <p>Boiaura is a general reading app and isn't directed at children under 13. It collects nothing about anyone, but Google accounts have their own age rules.</p>
+
+    <h2>10. Changes to this policy</h2>
+    <p>If the app starts handling data differently, we'll update this page and the date at the top before the change ships. Significant changes will also be noted in the release notes.</p>
+
+    <h2>11. Contact</h2>
+    <p>Questions or concerns: [CONTACT EMAIL].</p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <a class="brand" href="./"><img src="assets/symbol.png" alt=""><b>Boi<span>aura</span></b></a>
+      <nav aria-label="Legal">
+        <a href="privacy.html">Privacy policy</a>
+        <a href="terms.html">Terms of use</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
