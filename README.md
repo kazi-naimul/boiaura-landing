@@ -3,16 +3,6 @@
 Static site: landing page (`index.html`), privacy policy (`privacy.html`) and terms (`terms.html`).
 No build step. Colours and fonts match the app.
 
-## Before publishing
-
-Replace the placeholders in `privacy.html` and `terms.html`:
-
-- `[DEVELOPER NAME]`: your name or company
-- `[CONTACT EMAIL]`: an address people can write to
-- `[COUNTRY]`: the governing law in the terms
-
-Check with `grep -n '\[' privacy.html terms.html`.
-
 ## Publish on GitHub Pages
 
 1. Create a **public** repo (e.g. `boiaura-site`) and push this folder to it.
