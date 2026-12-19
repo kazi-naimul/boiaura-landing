@@ -35,12 +35,25 @@
           <p class="lead">Boiaura reads your EPUBs and PDFs, keeps them in your own Google Drive, and picks up where you left off on every device. No ads, no tracking, nothing between you and the page.</p>
           <div class="hero-actions">
             <a class="play-badge" href="https://play.google.com/store/apps/details?id=app.boiaura"><img src="assets/google-play-badge.png" width="564" height="168" alt="Get it on Google Play"></a>
-            <a class="button button-quiet" href="#download">Windows and Linux</a>
+            <a class="button button-quiet" href="/windows">Windows</a>
+            <a class="button button-quiet" href="/linux">Linux</a>
           </div>
-          <p class="hero-note">Android, Windows and Linux. iPhone, iPad and Mac are on the way.</p>
+          <p class="hero-note">Free. iPhone, iPad and Mac are on the way.</p>
         </div>
-        <img class="hero-shot" src="assets/shots/1-library-desktop-en-light.webp" width="1280" height="800" alt="The Boiaura library on a desktop: a continue-reading card, a reading goal of 5 of 24 books, and a shelf of Bangla and English books.">
+        <div class="hero-visual">
+          <img class="hero-shot" src="assets/shots/1-library-desktop-en-light.webp" width="1280" height="800" alt="The Boiaura library on a desktop: a continue-reading card, a reading goal of 5 of 24 books, and a shelf of Bangla and English books.">
+          <img class="hero-phone" src="assets/shots/7-reader-phone-bn-sepia.webp" width="400" height="860" alt="A Bangla page on a sepia background, on a phone.">
+        </div>
       </div>
+    </section>
+
+    <section class="strip" aria-label="At a glance">
+      <ul class="wrap">
+        <li><b>EPUB &amp; PDF</b><span>One reader for both</span></li>
+        <li><b class="bn">বাংলা &amp; English</b><span>Proper Bangla shaping</span></li>
+        <li><b>6 free libraries</b><span>Classics in one search</span></li>
+        <li><b>No ads, no tracking</b><span>Your Drive, your books</span></li>
+      </ul>
     </section>
 
     <section id="features">
@@ -140,24 +153,27 @@
       <div class="wrap">
         <div class="section-head">
           <h2>Download Boiaura.</h2>
-          <p>Free, with no ads and no subscriptions. Older versions are on the <a href="https://github.com/kazi-naimul/boiaura-releases/releases">releases page</a>.</p>
+          <p>Free, with no ads and no subscriptions. Every platform has its own link you can share.</p>
         </div>
         <div class="downloads">
-          <div class="download">
-            <h3>Android</h3>
-            <p class="file">Android 7 and newer. Updates arrive automatically through Google Play.</p>
+          <div class="download featured">
+            <div>
+              <h3>Android</h3>
+              <p class="file">Phones and tablets with Android 7 or newer. Updates arrive automatically.</p>
+            </div>
             <a class="play-badge" href="https://play.google.com/store/apps/details?id=app.boiaura"><img src="assets/google-play-badge.png" width="564" height="168" alt="Get it on Google Play"></a>
-            <a class="alt-link" href="https://github.com/kazi-naimul/boiaura-releases/releases/latest/download/boiaura-android-arm64.apk">Or download the APK</a>
           </div>
           <div class="download">
             <h3>Windows</h3>
-            <p class="file">Zip for 64-bit Windows 10 and 11. Unzip and open <code>boiaura.exe</code>.</p>
-            <a class="button" href="https://github.com/kazi-naimul/boiaura-releases/releases/latest/download/boiaura-windows-x64.zip">Download for Windows</a>
+            <p class="file">64-bit Windows 10 and 11. Unzip, then open <code>boiaura.exe</code>.</p>
+            <a class="button" href="/windows">Download for Windows</a>
+            <p class="share">Share: <a href="/windows">boiaura.kazinaimulhoque.com/windows</a></p>
           </div>
           <div class="download">
             <h3>Linux</h3>
-            <p class="file">64-bit package. Extract it and run <code>./install.sh</code>. No sudo needed.</p>
-            <a class="button" href="https://github.com/kazi-naimul/boiaura-releases/releases/latest/download/boiaura-linux-x64.tar.gz">Download for Linux</a>
+            <p class="file">64-bit. Extract, then run <code>./install.sh</code>. No sudo needed.</p>
+            <a class="button" href="/linux">Download for Linux</a>
+            <p class="share">Share: <a href="/linux">boiaura.kazinaimulhoque.com/linux</a></p>
           </div>
           <div class="download soon">
             <h3>iPhone, iPad and Mac</h3>
@@ -165,6 +181,7 @@
             <span class="tag">Coming later</span>
           </div>
         </div>
+        <p class="older">Older versions are on the <a href="https://github.com/kazi-naimul/boiaura-releases/releases">releases page</a>.</p>
       </div>
     </section>
 
@@ -181,17 +198,13 @@
             <p>You can browse and read free books from the Store without one. To keep your own library and sync it between devices, sign in with Google: your books live in your own Drive.</p>
           </details>
           <details>
-            <summary>Android says it blocked the install.</summary>
-            <p>That only happens with the APK download. Installing from Google Play avoids it and keeps Boiaura up to date. If you prefer the APK, allow your browser or file manager to install unknown apps when Android asks, then open the APK again.</p>
-          </details>
-          <details>
             <summary>Windows says "Windows protected your PC".</summary>
             <p>Windows shows this for new apps that aren't yet signed with a paid certificate. Click <strong>More info</strong>, then <strong>Run anyway</strong>. You only need to do this once.</p>
           </details>
           <details>
             <summary>How do I install it on Linux?</summary>
             <ol>
-              <li>Extract it: <code>tar xzf boiaura-*-linux-x64.tar.gz</code></li>
+              <li>Extract it: <code>tar xzf boiaura-linux-x64.tar.gz</code></li>
               <li>Run <code>./install.sh</code> in the extracted folder. Boiaura appears in your app menu.</li>
               <li>To remove it later, run <code>~/.local/lib/boiaura/uninstall.sh</code>.</li>
             </ol>

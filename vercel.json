@@ -1,0 +1,7 @@
+{
+  "redirects": [
+    { "source": "/android", "destination": "https://play.google.com/store/apps/details?id=app.boiaura", "permanent": false },
+    { "source": "/windows", "destination": "https://github.com/kazi-naimul/boiaura-releases/releases/latest/download/boiaura-windows-x64.zip", "permanent": false },
+    { "source": "/linux", "destination": "https://github.com/kazi-naimul/boiaura-releases/releases/latest/download/boiaura-linux-x64.tar.gz", "permanent": false }
+  ]
+}

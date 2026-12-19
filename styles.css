@@ -56,15 +56,19 @@ a:focus-visible, .button:focus-visible { outline: 2px solid var(--lamp); outline
 .button-quiet:hover { border-color: var(--cream); }
 
 /* Hero */
-.hero { background: var(--midnight); color: var(--cream); padding: 88px 0 0; overflow: hidden; }
-.hero .wrap { display: grid; gap: 56px; }
+.hero { background: var(--midnight); color: var(--cream); padding: 96px 0 112px; overflow: hidden; }
+.hero .wrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 64px; align-items: center; }
+@media (max-width: 960px) { .hero .wrap { grid-template-columns: 1fr; } .hero { padding: 72px 0 88px; } }
 .hero-copy { max-width: 640px; }
 .eyebrow { font-size: 14px; letter-spacing: 0.02em; color: var(--lamp); margin: 0 0 16px; }
-.hero h1 { font-size: clamp(38px, 6vw, 60px); line-height: 1.08; font-weight: 600; margin: 0 0 20px; letter-spacing: -0.02em; }
+.hero h1 { font-size: clamp(38px, 5vw, 56px); line-height: 1.08; font-weight: 600; margin: 0 0 20px; letter-spacing: -0.02em; }
 .hero p.lead { font-size: 19px; color: rgba(246, 238, 220, 0.8); margin: 0 0 32px; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
 .hero-note { font-size: 14px; color: rgba(246, 238, 220, 0.6); margin-top: 16px; }
-.hero-shot { border-radius: 12px 12px 0 0; border: 1px solid rgba(246, 238, 220, 0.14); border-bottom: 0; box-shadow: 0 -20px 60px rgba(0, 0, 0, 0.25); }
+.hero-visual { position: relative; padding: 0 0 48px 64px; }
+.hero-shot { border-radius: 12px; border: 1px solid rgba(246, 238, 220, 0.14); box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35); }
+.hero-phone { position: absolute; left: 0; bottom: 0; width: 30%; border-radius: 18px; border: 4px solid #1d2f54; box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4); }
+@media (max-width: 560px) { .hero-visual { padding: 0 0 32px 32px; } }
 
 /* Sections */
 section { padding: 96px 0; }
@@ -104,7 +108,8 @@ section + section { border-top: 1px solid var(--line); }
 .band a { color: var(--lamp); }
 
 /* Downloads */
-.downloads { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; }
+.downloads { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+@media (max-width: 860px) { .downloads { grid-template-columns: 1fr; } }
 .download { border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; display: flex; flex-direction: column; gap: 8px; background: #fff; }
 .download h3 { margin: 0; font-size: 20px; font-weight: 600; }
 .download .file { font-size: 14px; color: var(--ink-muted); margin: 0 0 12px; flex: 1; }
@@ -112,6 +117,10 @@ section + section { border-top: 1px solid var(--line); }
 .download .button:hover { background: var(--midnight-top); }
 .download.soon { background: transparent; }
 .download.soon .tag { font-size: 14px; color: var(--amber-text); font-weight: 500; }
+.download.featured { grid-column: 1 / -1; flex-direction: row; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap; background: var(--cream); border-color: transparent; }
+.download.featured .file { margin: 4px 0 0; }
+.download .share { font-size: 13px; color: var(--ink-muted); margin: 4px 0 0; overflow-wrap: anywhere; }
+.older { margin-top: 24px; color: var(--ink-muted); font-size: 15px; }
 
 /* FAQ */
 .faq { max-width: 760px; }
@@ -145,3 +154,12 @@ code { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 0.9em;
 .download .play-badge img { height: 52px; }
 .alt-link { font-size: 14px; color: var(--ink-muted); }
 .hero-actions { align-items: center; }
+
+/* At-a-glance strip under the hero */
+.strip { padding: 0; border-bottom: 1px solid var(--line); }
+.strip ul { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); margin: 0 auto; }
+.strip li { padding: 28px 24px; display: flex; flex-direction: column; gap: 2px; }
+.strip li + li { border-left: 1px solid var(--line); }
+.strip b { font-weight: 600; font-size: 17px; }
+.strip span { color: var(--ink-muted); font-size: 14px; }
+@media (max-width: 760px) { .strip ul { grid-template-columns: 1fr 1fr; } .strip li:nth-child(3) { border-left: 0; } .strip li:nth-child(n+3) { border-top: 1px solid var(--line); } }
