@@ -92,8 +92,9 @@ section + section { border-top: 1px solid var(--line); }
   .feature { grid-template-columns: 1fr; gap: 32px; }
   .feature.flip .feature-media { order: 0; }
   .phone { width: 220px; }
-  .phone.small { display: none; }
 }
+/* Two phones need 500px beside the text. */
+@media (max-width: 1112px) { .phone.small { display: none; } }
 
 /* Small feature grid */
 .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
@@ -109,7 +110,7 @@ section + section { border-top: 1px solid var(--line); }
 
 /* Downloads */
 .downloads { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
-@media (max-width: 860px) { .downloads { grid-template-columns: 1fr; } }
+@media (max-width: 1040px) { .downloads { grid-template-columns: 1fr; } }
 .download { border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; display: flex; flex-direction: column; gap: 8px; background: #fff; }
 .download h3 { margin: 0; font-size: 20px; font-weight: 600; }
 .download .file { font-size: 14px; color: var(--ink-muted); margin: 0 0 12px; flex: 1; }
